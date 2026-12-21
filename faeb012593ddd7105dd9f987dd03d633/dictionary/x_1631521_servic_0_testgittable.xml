@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e9bec16993ddd7105dd9f987dd03d628" label="TestGitTable" max_length="40" name="x_1631521_servic_0_testgittable" type="collection"/>
+</database>
